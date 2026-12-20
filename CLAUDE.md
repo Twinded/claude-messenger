@@ -15,9 +15,8 @@ Client desktop Electron style MSN Messenger 7 pour piloter Claude via le Claude 
 
 - **Langue** : français (UI par défaut + commits + communication)
 - **Commits** : Conventional Commits français (`feat(scope): ...`, `fix(scope): ...`, `chore(scope): ...`)
-- **Pas de README générés** sauf si demandé (sauf le README racine déjà initialisé)
+- **README racine** déjà initialisé (l'override "pas de README générés" du global s'applique au reste)
 - **TypeScript strict** côté `electron/` et `shared/` ; le renderer reste en JS/JSX (cohérent avec upstream tant qu'on ne touche pas)
-- **Avatars Discord obligatoires** côté UI (règle workspace ~/www)
 
 ## Règles d'architecture
 
